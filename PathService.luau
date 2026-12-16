@@ -1,3 +1,6 @@
+-- Discord: @dialup.quinn
+-- Roblox: @dialupquinn
+
 --!optimize 2
 --!native
 
